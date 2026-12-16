@@ -9,8 +9,11 @@
         <module name="OnTap3" />
       </profile>
     </annotationProcessing>
+<<<<<<< HEAD
     <bytecodeTargetLevel>
       <module name="OnTap3" target="1.8" />
     </bytecodeTargetLevel>
+=======
+>>>>>>> origin/main
   </component>
 </project>
